@@ -2,6 +2,8 @@
   "name": "restore-bls92-com",
   "compatibility_date": "2026-12-23",
   "assets": {
-    "directory": "./bls92.com"
+    "directory": "./bls92.com",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
   }
 }
