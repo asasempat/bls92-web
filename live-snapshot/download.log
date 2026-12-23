@@ -1,0 +1,673 @@
+--2026-12-23 07:31:21--  https://bls92.com/
+Resolving bls92.com (bls92.com)... 172.67.161.131, 104.21.66.158, 2606:4700:3032::6815:429e, ...
+Connecting to bls92.com (bls92.com)|172.67.161.131|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘live-snapshot/bls92.com/index.html’
+
+     0K .......... .......... .......... .......... ..........  231M
+    50K .......... .......... .........                        13.9M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:21 (34.1 MB/s) - ‘live-snapshot/bls92.com/index.html’ saved [81067]
+
+--2026-12-23 07:31:21--  https://bls92.com/favicon-128x128.png
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 6571 (6.4K) [image/png]
+Saving to: ‘live-snapshot/bls92.com/favicon-128x128.png’
+
+     0K ......                                                100%  189M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:21 (189 MB/s) - ‘live-snapshot/bls92.com/favicon-128x128.png’ saved [6571/6571]
+
+--2026-12-23 07:31:21--  https://bls92.com/_next/static/media/916d3686010a8de2-s.p.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7884 (7.7K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/916d3686010a8de2-s.p.woff2’
+
+     0K .......                                               100%  177M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:21 (177 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/916d3686010a8de2-s.p.woff2’ saved [7884/7884]
+
+--2026-12-23 07:31:22--  https://bls92.com/_next/static/media/7777133e901cd5ed-s.p.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7748 (7.6K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/7777133e901cd5ed-s.p.woff2’
+
+     0K .......                                               100%  190M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:22 (190 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/7777133e901cd5ed-s.p.woff2’ saved [7748/7748]
+
+--2026-12-23 07:31:22--  https://bls92.com/_next/static/media/d869208648ca5469-s.p.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 8000 (7.8K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/d869208648ca5469-s.p.woff2’
+
+     0K .......                                               100%  145M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:22 (145 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/d869208648ca5469-s.p.woff2’ saved [8000/8000]
+
+--2026-12-23 07:31:22--  https://bls92.com/_next/static/media/9a881e2ac07d406b-s.p.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7816 (7.6K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/9a881e2ac07d406b-s.p.woff2’
+
+     0K .......                                               100%  202M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:22 (202 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/9a881e2ac07d406b-s.p.woff2’ saved [7816/7816]
+
+--2026-12-23 07:31:22--  https://bls92.com/_next/static/css/884420af70a6da83.css
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 3820 (3.7K) [text/css]
+Saving to: ‘live-snapshot/bls92.com/_next/static/css/884420af70a6da83.css’
+
+     0K ...                                                   100%  141M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:22 (141 MB/s) - ‘live-snapshot/bls92.com/_next/static/css/884420af70a6da83.css’ saved [3820/3820]
+
+--2026-12-23 07:31:22--  https://bls92.com/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 91460 (89K) [text/javascript]
+Saving to: ‘live-snapshot/bls92.com/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js’
+
+     0K .......... .......... .......... .......... .......... 55%  268M 0s
+    50K .......... .......... .......... .........            100%  196M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:23 (231 MB/s) - ‘live-snapshot/bls92.com/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js’ saved [91460/91460]
+
+--2026-12-23 07:31:23--  https://bls92.com/_next/static/chunks/webpack-355ceab55f72754c.js
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5935 (5.8K) [text/javascript]
+Saving to: ‘live-snapshot/bls92.com/_next/static/chunks/webpack-355ceab55f72754c.js’
+
+     0K .....                                                 100%  229M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:23 (229 MB/s) - ‘live-snapshot/bls92.com/_next/static/chunks/webpack-355ceab55f72754c.js’ saved [5935/5935]
+
+--2026-12-23 07:31:23--  https://bls92.com/_next/static/chunks/framework-0c7baedefba6b077.js
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 141047 (138K) [text/javascript]
+Saving to: ‘live-snapshot/bls92.com/_next/static/chunks/framework-0c7baedefba6b077.js’
+
+     0K .......... .......... .......... .......... .......... 36%  149M 0s
+    50K .......... .......... .......... .......... .......... 72%  142M 0s
+   100K .......... .......... .......... .......              100% 70.3M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:23 (112 MB/s) - ‘live-snapshot/bls92.com/_next/static/chunks/framework-0c7baedefba6b077.js’ saved [141047/141047]
+
+--2026-12-23 07:31:23--  https://bls92.com/_next/static/chunks/main-2f8a559bf41c5649.js
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 115081 (112K) [text/javascript]
+Saving to: ‘live-snapshot/bls92.com/_next/static/chunks/main-2f8a559bf41c5649.js’
+
+     0K .......... .......... .......... .......... .......... 44%  115M 0s
+    50K .......... .......... .......... .......... .......... 88%  143M 0s
+   100K .......... ..                                         100%  151M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:23 (130 MB/s) - ‘live-snapshot/bls92.com/_next/static/chunks/main-2f8a559bf41c5649.js’ saved [115081/115081]
+
+--2026-12-23 07:31:23--  https://bls92.com/_next/static/chunks/pages/_app-5694e5b1845238e1.js
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 283402 (277K) [text/javascript]
+Saving to: ‘live-snapshot/bls92.com/_next/static/chunks/pages/_app-5694e5b1845238e1.js’
+
+     0K .......... .......... .......... .......... .......... 18%  149M 0s
+    50K .......... .......... .......... .......... .......... 36%  151M 0s
+   100K .......... .......... .......... .......... .......... 54%  135M 0s
+   150K .......... .......... .......... .......... .......... 72%  100M 0s
+   200K .......... .......... .......... .......... .......... 90%  183M 0s
+   250K .......... .......... ......                          100%  117M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:23 (136 MB/s) - ‘live-snapshot/bls92.com/_next/static/chunks/pages/_app-5694e5b1845238e1.js’ saved [283402/283402]
+
+--2026-12-23 07:31:24--  https://bls92.com/_next/static/chunks/158-c2cd94a3dbb2f25a.js
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 121445 (119K) [text/javascript]
+Saving to: ‘live-snapshot/bls92.com/_next/static/chunks/158-c2cd94a3dbb2f25a.js’
+
+     0K .......... .......... .......... .......... .......... 42%  314M 0s
+    50K .......... .......... .......... .......... .......... 84%  114M 0s
+   100K .......... ........                                   100%  644M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:24 (189 MB/s) - ‘live-snapshot/bls92.com/_next/static/chunks/158-c2cd94a3dbb2f25a.js’ saved [121445/121445]
+
+--2026-12-23 07:31:24--  https://bls92.com/_next/static/chunks/pages/index-d3ec73b2fdb8d98b.js
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 38879 (38K) [text/javascript]
+Saving to: ‘live-snapshot/bls92.com/_next/static/chunks/pages/index-d3ec73b2fdb8d98b.js’
+
+     0K .......... .......... .......... .......              100%  496M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:24 (496 MB/s) - ‘live-snapshot/bls92.com/_next/static/chunks/pages/index-d3ec73b2fdb8d98b.js’ saved [38879/38879]
+
+--2026-12-23 07:31:24--  https://bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_buildManifest.js
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 384 [text/javascript]
+Saving to: ‘live-snapshot/bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_buildManifest.js’
+
+     0K                                                       100% 18.8M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:24 (18.8 MB/s) - ‘live-snapshot/bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_buildManifest.js’ saved [384/384]
+
+--2026-12-23 07:31:24--  https://bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_ssgManifest.js
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 77 [text/javascript]
+Saving to: ‘live-snapshot/bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_ssgManifest.js’
+
+     0K                                                       100%  150M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:24 (150 MB/s) - ‘live-snapshot/bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_ssgManifest.js’ saved [77/77]
+
+--2026-12-23 07:31:24--  https://bls92.com/logo_bls.png
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 55147 (54K) [image/png]
+Saving to: ‘live-snapshot/bls92.com/logo_bls.png’
+
+     0K .......... .......... .......... .......... .......... 92%  105M 0s
+    50K ...                                                   100% 7.18T=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:24 (113 MB/s) - ‘live-snapshot/bls92.com/logo_bls.png’ saved [55147/55147]
+
+--2026-12-23 07:31:25--  https://bls92.com/arrow-down.png
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 182 [image/png]
+Saving to: ‘live-snapshot/bls92.com/arrow-down.png’
+
+     0K                                                       100%  490M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:25 (490 MB/s) - ‘live-snapshot/bls92.com/arrow-down.png’ saved [182/182]
+
+--2026-12-23 07:31:25--  https://bls92.com/banner.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 400301 (391K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/banner.jpg’
+
+     0K .......... .......... .......... .......... .......... 12%  263M 0s
+    50K .......... .......... .......... .......... .......... 25%  340M 0s
+   100K .......... .......... .......... .......... .......... 38%  247M 0s
+   150K .......... .......... .......... .......... .......... 51%  246M 0s
+   200K .......... .......... .......... .......... .......... 63%  283M 0s
+   250K .......... .......... .......... .......... .......... 76%  221M 0s
+   300K .......... .......... .......... .......... .......... 89%  112M 0s
+   350K .......... .......... .......... ..........           100%  273M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:25 (224 MB/s) - ‘live-snapshot/bls92.com/banner.jpg’ saved [400301/400301]
+
+--2026-12-23 07:31:25--  https://bls92.com/gallery/detail/chan_306_01.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 376529 (368K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/detail/chan_306_01.jpg’
+
+     0K .......... .......... .......... .......... .......... 13%  330M 0s
+    50K .......... .......... .......... .......... .......... 27%  338M 0s
+   100K .......... .......... .......... .......... .......... 40%  334M 0s
+   150K .......... .......... .......... .......... .......... 54%  258M 0s
+   200K .......... .......... .......... .......... .......... 67%  623M 0s
+   250K .......... .......... .......... .......... .......... 81%  599M 0s
+   300K .......... .......... .......... .......... .......... 95%  627M 0s
+   350K .......... .......                                    100%  741M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:25 (404 MB/s) - ‘live-snapshot/bls92.com/gallery/detail/chan_306_01.jpg’ saved [376529/376529]
+
+--2026-12-23 07:31:25--  https://bls92.com/gallery/detail/tb_241_04.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 441878 (432K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/detail/tb_241_04.jpg’
+
+     0K .......... .......... .......... .......... .......... 11%  318M 0s
+    50K .......... .......... .......... .......... .......... 23%  322M 0s
+   100K .......... .......... .......... .......... .......... 34% 38.3M 0s
+   150K .......... .......... .......... .......... .......... 46%  199M 0s
+   200K .......... .......... .......... .......... .......... 57%  338M 0s
+   250K .......... .......... .......... .......... .......... 69%  426M 0s
+   300K .......... .......... .......... .......... .......... 81%  651M 0s
+   350K .......... .......... .......... .......... .......... 92%  637M 0s
+   400K .......... .......... .......... .                    100%  544M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:25 (184 MB/s) - ‘live-snapshot/bls92.com/gallery/detail/tb_241_04.jpg’ saved [441878/441878]
+
+--2026-12-23 07:31:26--  https://bls92.com/gallery/detail/chan_305_02.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 134837 (132K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/detail/chan_305_02.jpg’
+
+     0K .......... .......... .......... .......... .......... 37%  438M 0s
+    50K .......... .......... .......... .......... .......... 75%  127M 0s
+   100K .......... .......... .......... .                    100%  352M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:26 (220 MB/s) - ‘live-snapshot/bls92.com/gallery/detail/chan_305_02.jpg’ saved [134837/134837]
+
+--2026-12-23 07:31:26--  https://bls92.com/gallery/detail/tb_165_03.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 311705 (304K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/detail/tb_165_03.jpg’
+
+     0K .......... .......... .......... .......... .......... 16%  210M 0s
+    50K .......... .......... .......... .......... .......... 32%  408M 0s
+   100K .......... .......... .......... .......... .......... 49%  493M 0s
+   150K .......... .......... .......... .......... .......... 65%  308M 0s
+   200K .......... .......... .......... .......... .......... 82%  108M 0s
+   250K .......... .......... .......... .......... .......... 98%  456M 0s
+   300K ....                                                  100% 8.19T=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:26 (254 MB/s) - ‘live-snapshot/bls92.com/gallery/detail/tb_165_03.jpg’ saved [311705/311705]
+
+--2026-12-23 07:31:26--  https://bls92.com/gallery/chan_301_01.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 42308 (41K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/chan_301_01.jpg’
+
+     0K .......... .......... .......... .......... .         100% 63.0M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:26 (63.0 MB/s) - ‘live-snapshot/bls92.com/gallery/chan_301_01.jpg’ saved [42308/42308]
+
+--2026-12-23 07:31:26--  https://bls92.com/gallery/tb_241_02.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 64376 (63K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/tb_241_02.jpg’
+
+     0K .......... .......... .......... .......... .......... 79%  471M 0s
+    50K .......... ..                                         100%  399M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:26 (454 MB/s) - ‘live-snapshot/bls92.com/gallery/tb_241_02.jpg’ saved [64376/64376]
+
+--2026-12-23 07:31:27--  https://bls92.com/gallery/chan_302_02.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 67989 (66K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/chan_302_02.jpg’
+
+     0K .......... .......... .......... .......... .......... 75%  435M 0s
+    50K .......... ......                                     100%  574M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:27 (462 MB/s) - ‘live-snapshot/bls92.com/gallery/chan_302_02.jpg’ saved [67989/67989]
+
+--2026-12-23 07:31:27--  https://bls92.com/gallery/tb_202_02.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 46527 (45K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/tb_202_02.jpg’
+
+     0K .......... .......... .......... .......... .....     100%  383M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:27 (383 MB/s) - ‘live-snapshot/bls92.com/gallery/tb_202_02.jpg’ saved [46527/46527]
+
+--2026-12-23 07:31:27--  https://bls92.com/gallery/chan_303_04.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 50836 (50K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/chan_303_04.jpg’
+
+     0K .......... .......... .......... .......... ......... 100%  505M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:27 (505 MB/s) - ‘live-snapshot/bls92.com/gallery/chan_303_04.jpg’ saved [50836/50836]
+
+--2026-12-23 07:31:27--  https://bls92.com/gallery/tb_203_01.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 52467 (51K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/tb_203_01.jpg’
+
+     0K .......... .......... .......... .......... .......... 97%  269M 0s
+    50K .                                                     100% 2.30T=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:27 (276 MB/s) - ‘live-snapshot/bls92.com/gallery/tb_203_01.jpg’ saved [52467/52467]
+
+--2026-12-23 07:31:28--  https://bls92.com/gallery/chan_304_18.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 58344 (57K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/chan_304_18.jpg’
+
+     0K .......... .......... .......... .......... .......... 87% 69.6M 0s
+    50K ......                                                100%  240M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:28 (76.2 MB/s) - ‘live-snapshot/bls92.com/gallery/chan_304_18.jpg’ saved [58344/58344]
+
+--2026-12-23 07:31:28--  https://bls92.com/gallery/tb_204_13.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 66020 (64K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/tb_204_13.jpg’
+
+     0K .......... .......... .......... .......... .......... 77% 25.9M 0s
+    50K .......... ....                                       100%  512M=0.002s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:28 (32.9 MB/s) - ‘live-snapshot/bls92.com/gallery/tb_204_13.jpg’ saved [66020/66020]
+
+--2026-12-23 07:31:28--  https://bls92.com/gallery/chan_305_01.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 47926 (47K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/chan_305_01.jpg’
+
+     0K .......... .......... .......... .......... ......    100%  491M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:28 (491 MB/s) - ‘live-snapshot/bls92.com/gallery/chan_305_01.jpg’ saved [47926/47926]
+
+--2026-12-23 07:31:28--  https://bls92.com/gallery/tb_165_04.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 40059 (39K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/tb_165_04.jpg’
+
+     0K .......... .......... .......... .........            100%  344M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:28 (344 MB/s) - ‘live-snapshot/bls92.com/gallery/tb_165_04.jpg’ saved [40059/40059]
+
+--2026-12-23 07:31:29--  https://bls92.com/gallery/chan_306_01.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 58846 (57K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/chan_306_01.jpg’
+
+     0K .......... .......... .......... .......... .......... 87%  465M 0s
+    50K .......                                               100%  325M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:29 (441 MB/s) - ‘live-snapshot/bls92.com/gallery/chan_306_01.jpg’ saved [58846/58846]
+
+--2026-12-23 07:31:29--  https://bls92.com/gallery/tb_166_02.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 64769 (63K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/gallery/tb_166_02.jpg’
+
+     0K .......... .......... .......... .......... .......... 79%  356M 0s
+    50K .......... ...                                        100%  215M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:29 (313 MB/s) - ‘live-snapshot/bls92.com/gallery/tb_166_02.jpg’ saved [64769/64769]
+
+--2026-12-23 07:31:29--  https://bls92.com/client/bomba.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 21004 (21K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/bomba.jpg’
+
+     0K .......... ..........                                 100%  472M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:29 (472 MB/s) - ‘live-snapshot/bls92.com/client/bomba.jpg’ saved [21004/21004]
+
+--2026-12-23 07:31:29--  https://bls92.com/client/pln_batubara.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 13878 (14K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/pln_batubara.jpg’
+
+     0K .......... ...                                        100%  559M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:29 (559 MB/s) - ‘live-snapshot/bls92.com/client/pln_batubara.jpg’ saved [13878/13878]
+
+--2026-12-23 07:31:30--  https://bls92.com/client/pln.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 13069 (13K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/pln.jpg’
+
+     0K .......... ..                                         100%  479M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:30 (479 MB/s) - ‘live-snapshot/bls92.com/client/pln.jpg’ saved [13069/13069]
+
+--2026-12-23 07:31:30--  https://bls92.com/client/indonesia_power.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 43639 (43K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/indonesia_power.jpg’
+
+     0K .......... .......... .......... .......... ..        100%  414M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:30 (414 MB/s) - ‘live-snapshot/bls92.com/client/indonesia_power.jpg’ saved [43639/43639]
+
+--2026-12-23 07:31:30--  https://bls92.com/client/antam.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 29068 (28K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/antam.jpg’
+
+     0K .......... .......... ........                        100%  307M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:30 (307 MB/s) - ‘live-snapshot/bls92.com/client/antam.jpg’ saved [29068/29068]
+
+--2026-12-23 07:31:30--  https://bls92.com/client/pelayaran.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 13167 (13K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/pelayaran.jpg’
+
+     0K .......... ..                                         100%  473M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:30 (473 MB/s) - ‘live-snapshot/bls92.com/client/pelayaran.jpg’ saved [13167/13167]
+
+--2026-12-23 07:31:31--  https://bls92.com/client/whw_alumina.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12231 (12K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/whw_alumina.jpg’
+
+     0K .......... .                                          100%  220M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:31 (220 MB/s) - ‘live-snapshot/bls92.com/client/whw_alumina.jpg’ saved [12231/12231]
+
+--2026-12-23 07:31:31--  https://bls92.com/client/cakrawala_nusa_bahari.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12224 (12K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/cakrawala_nusa_bahari.jpg’
+
+     0K .......... .                                          100%  120M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:31 (120 MB/s) - ‘live-snapshot/bls92.com/client/cakrawala_nusa_bahari.jpg’ saved [12224/12224]
+
+--2026-12-23 07:31:31--  https://bls92.com/client/alamjaya.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 16781 (16K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/alamjaya.jpg’
+
+     0K .......... ......                                     100%  307M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:31 (307 MB/s) - ‘live-snapshot/bls92.com/client/alamjaya.jpg’ saved [16781/16781]
+
+--2026-12-23 07:31:31--  https://bls92.com/client/ghani_raya.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 24830 (24K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/ghani_raya.jpg’
+
+     0K .......... .......... ....                            100%  388M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:31 (388 MB/s) - ‘live-snapshot/bls92.com/client/ghani_raya.jpg’ saved [24830/24830]
+
+--2026-12-23 07:31:32--  https://bls92.com/client/amanah_batu_alam.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 75840 (74K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/amanah_batu_alam.jpg’
+
+     0K .......... .......... .......... .......... .......... 67% 89.1M 0s
+    50K .......... .......... ....                            100%  376M=0.001s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:32 (118 MB/s) - ‘live-snapshot/bls92.com/client/amanah_batu_alam.jpg’ saved [75840/75840]
+
+--2026-12-23 07:31:32--  https://bls92.com/client/rizki_anugrah.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 68677 (67K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/rizki_anugrah.jpg’
+
+     0K .......... .......... .......... .......... .......... 74%  441M 0s
+    50K .......... .......                                    100%  583M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:32 (470 MB/s) - ‘live-snapshot/bls92.com/client/rizki_anugrah.jpg’ saved [68677/68677]
+
+--2026-12-23 07:31:32--  https://bls92.com/client/arutmin_indonesia.jpg
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 16313 (16K) [image/jpeg]
+Saving to: ‘live-snapshot/bls92.com/client/arutmin_indonesia.jpg’
+
+     0K .......... .....                                      100%  333M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:32 (333 MB/s) - ‘live-snapshot/bls92.com/client/arutmin_indonesia.jpg’ saved [16313/16313]
+
+--2026-12-23 07:31:32--  https://bls92.com/_next/static/media/87c72f23c47212b9-s.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 39564 (39K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/87c72f23c47212b9-s.woff2’
+
+     0K .......... .......... .......... ........             100% 97.9M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:32 (97.9 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/87c72f23c47212b9-s.woff2’ saved [39564/39564]
+
+--2026-12-23 07:31:33--  https://bls92.com/_next/static/media/591327bf3b62a611-s.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5544 (5.4K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/591327bf3b62a611-s.woff2’
+
+     0K .....                                                 100%  213M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:33 (213 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/591327bf3b62a611-s.woff2’ saved [5544/5544]
+
+--2026-12-23 07:31:33--  https://bls92.com/_next/static/media/839135d04a097cea-s.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 39136 (38K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/839135d04a097cea-s.woff2’
+
+     0K .......... .......... .......... ........             100%  465M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:33 (465 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/839135d04a097cea-s.woff2’ saved [39136/39136]
+
+--2026-12-23 07:31:33--  https://bls92.com/_next/static/media/370d1cc320ec5619-s.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5452 (5.3K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/370d1cc320ec5619-s.woff2’
+
+     0K .....                                                 100%  209M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:33 (209 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/370d1cc320ec5619-s.woff2’ saved [5452/5452]
+
+--2026-12-23 07:31:34--  https://bls92.com/_next/static/media/3828f203592f7603-s.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 39324 (38K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/3828f203592f7603-s.woff2’
+
+     0K .......... .......... .......... ........             100%  438M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:34 (438 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/3828f203592f7603-s.woff2’ saved [39324/39324]
+
+--2026-12-23 07:31:34--  https://bls92.com/_next/static/media/10939feefdad71be-s.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5512 (5.4K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/10939feefdad71be-s.woff2’
+
+     0K .....                                                 100%  214M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:34 (214 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/10939feefdad71be-s.woff2’ saved [5512/5512]
+
+--2026-12-23 07:31:34--  https://bls92.com/_next/static/media/20b8b8f6f47c1e10-s.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 39148 (38K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/20b8b8f6f47c1e10-s.woff2’
+
+     0K .......... .......... .......... ........             100%  434M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:35 (434 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/20b8b8f6f47c1e10-s.woff2’ saved [39148/39148]
+
+--2026-12-23 07:31:35--  https://bls92.com/_next/static/media/f93b79c1ea023ab6-s.woff2
+Reusing existing connection to bls92.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5384 (5.3K) [font/woff2]
+Saving to: ‘live-snapshot/bls92.com/_next/static/media/f93b79c1ea023ab6-s.woff2’
+
+     0K .....                                                 100%  209M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-12-23 07:31:35 (209 MB/s) - ‘live-snapshot/bls92.com/_next/static/media/f93b79c1ea023ab6-s.woff2’ saved [5384/5384]
+
+FINISHED --2026-12-23 07:31:35--
+Total wall clock time: 14s
+Downloaded: 56 files, 3.7M in 0.02s (172 MB/s)

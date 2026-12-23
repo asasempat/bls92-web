@@ -1,0 +1,292 @@
+{
+  "source": "https://bls92.com",
+  "captured_at": "2026-12-23T07:31:35.431481+00:00",
+  "wget_exit_code": 0,
+  "files": [
+    {
+      "path": "bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_buildManifest.js",
+      "bytes": 384,
+      "sha256": "46213a442155f563d1d60c5c02abf2bbe100d9f359d6246ef87f2714fe8eb632"
+    },
+    {
+      "path": "bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_ssgManifest.js",
+      "bytes": 77,
+      "sha256": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/158-c2cd94a3dbb2f25a.js",
+      "bytes": 121445,
+      "sha256": "89d0fe92314623fd33ed675c3449609753c1b415611da4eff52c2ac3d9050554"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/framework-0c7baedefba6b077.js",
+      "bytes": 141047,
+      "sha256": "1cd1cca3aebcdd10c33d713a95479909354ddbc5d5ad9761466ac27ea528895d"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/main-2f8a559bf41c5649.js",
+      "bytes": 115081,
+      "sha256": "1b3688fb6ea6ab464f23bae1057b00bc388b5b5970a87aa7f5742f23631141d1"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/pages/_app-5694e5b1845238e1.js",
+      "bytes": 283402,
+      "sha256": "49b0fc0e81ab563fc595ed10d2aad15e2ce185ae70ee9f16c35bad1eb1f5426f"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/pages/index-d3ec73b2fdb8d98b.js",
+      "bytes": 38879,
+      "sha256": "88ade66619fd305630711579f975f700a7eef81bd07e0ac9a883f6904fe6609f"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js",
+      "bytes": 91460,
+      "sha256": "0225eb034d024a03bdc90ea6c79f56193662e7c3eee909696298820e517cbb83"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/webpack-355ceab55f72754c.js",
+      "bytes": 5935,
+      "sha256": "ce9c5fa1b30ff3b7f8e54b8fb538b0d03de1b508ed3c6388496f07c2c23229cd"
+    },
+    {
+      "path": "bls92.com/_next/static/css/884420af70a6da83.css",
+      "bytes": 3820,
+      "sha256": "ce28c828a1f135af4c73291626f375b6a8b4684e60ccccfe64ac41d98be8b8dc"
+    },
+    {
+      "path": "bls92.com/_next/static/media/10939feefdad71be-s.woff2",
+      "bytes": 5512,
+      "sha256": "9c15f7b06458075c69b40e79f03e62d43017ecf4c618487add407ee47e438684"
+    },
+    {
+      "path": "bls92.com/_next/static/media/20b8b8f6f47c1e10-s.woff2",
+      "bytes": 39148,
+      "sha256": "6197a4123dfc798c91a85e5e1fde08a54770adfcdfd7300ff70dd26459cea817"
+    },
+    {
+      "path": "bls92.com/_next/static/media/370d1cc320ec5619-s.woff2",
+      "bytes": 5452,
+      "sha256": "5f9d6298f5edc6d2b57a6f3a30f87f1c93c84b7aad7c5e9bf9d3a2c9384403fa"
+    },
+    {
+      "path": "bls92.com/_next/static/media/3828f203592f7603-s.woff2",
+      "bytes": 39324,
+      "sha256": "d036ece30c4960751b1d3f45e566e69ee976aa8b8e79dec5500b403f14cce653"
+    },
+    {
+      "path": "bls92.com/_next/static/media/591327bf3b62a611-s.woff2",
+      "bytes": 5544,
+      "sha256": "cb8bdeabc838774d9808eb7c4cfcea963b57855e34f84b54797076940c8e5986"
+    },
+    {
+      "path": "bls92.com/_next/static/media/7777133e901cd5ed-s.p.woff2",
+      "bytes": 7748,
+      "sha256": "cd36de204aca2d5fa263a731f7c20009b5e3d754ba1f1e03c33e93a48f3e7446"
+    },
+    {
+      "path": "bls92.com/_next/static/media/839135d04a097cea-s.woff2",
+      "bytes": 39136,
+      "sha256": "721c714f0c0f4e859764f5c476aa7abc47bcb86689d50a7f9cf8a1ccbb4020f5"
+    },
+    {
+      "path": "bls92.com/_next/static/media/87c72f23c47212b9-s.woff2",
+      "bytes": 39564,
+      "sha256": "478b3ab728aaa25a76c8cd8bb04addde92c43d72e643d0fdc455340b44c3f074"
+    },
+    {
+      "path": "bls92.com/_next/static/media/916d3686010a8de2-s.p.woff2",
+      "bytes": 7884,
+      "sha256": "7d93459d86585bfcdbb7e0376056226adb25821ee54b96236fe2123e9560929f"
+    },
+    {
+      "path": "bls92.com/_next/static/media/9a881e2ac07d406b-s.p.woff2",
+      "bytes": 7816,
+      "sha256": "9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526"
+    },
+    {
+      "path": "bls92.com/_next/static/media/d869208648ca5469-s.p.woff2",
+      "bytes": 8000,
+      "sha256": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149"
+    },
+    {
+      "path": "bls92.com/_next/static/media/f93b79c1ea023ab6-s.woff2",
+      "bytes": 5384,
+      "sha256": "4ce2c84c474fb80b33e347ae6f356796021d6fd42e88a6352fc6e9ca0b22bd63"
+    },
+    {
+      "path": "bls92.com/arrow-down.png",
+      "bytes": 182,
+      "sha256": "b72137c2f9a5addae6e3e670932a0f6f81ac3b5b9531ce48f27168f22e9fe7cb"
+    },
+    {
+      "path": "bls92.com/banner.jpg",
+      "bytes": 400301,
+      "sha256": "91f8387b9590090ad8be267696963a69b9c2b455126561908081267f635818b9"
+    },
+    {
+      "path": "bls92.com/client/alamjaya.jpg",
+      "bytes": 16781,
+      "sha256": "b5f6de277bd98594624c379ea070585e4d1f9b1397f5987904c42a773432d37d"
+    },
+    {
+      "path": "bls92.com/client/amanah_batu_alam.jpg",
+      "bytes": 75840,
+      "sha256": "535f5bee36797c93ce33e85c0bc81bb126e445e664d528c3a28fdee8a5c4d47b"
+    },
+    {
+      "path": "bls92.com/client/antam.jpg",
+      "bytes": 29068,
+      "sha256": "105c253b777aa7c3a9a140799d1fb34eda53787fad5d8c7c588dc3cb82a46670"
+    },
+    {
+      "path": "bls92.com/client/arutmin_indonesia.jpg",
+      "bytes": 16313,
+      "sha256": "3e1ae89babda6f96f889c4cd07c2774fce26fe0b63070a402ed4cb2ad81b3aeb"
+    },
+    {
+      "path": "bls92.com/client/bomba.jpg",
+      "bytes": 21004,
+      "sha256": "7c696bf0c7785c07bf59e941460806e37b6573f5dff5efaf66d91d34225582ec"
+    },
+    {
+      "path": "bls92.com/client/cakrawala_nusa_bahari.jpg",
+      "bytes": 12224,
+      "sha256": "ccf99ef50b9763571c85d1d71432dda74376898a283fdb5b6141d8c1c8189d5d"
+    },
+    {
+      "path": "bls92.com/client/ghani_raya.jpg",
+      "bytes": 24830,
+      "sha256": "1b5d9fb6de27647cfccfe576d99a7abebbe56bab2884b6a7ad9756729967306a"
+    },
+    {
+      "path": "bls92.com/client/indonesia_power.jpg",
+      "bytes": 43639,
+      "sha256": "9ddb7b28da952d6a23b49ddeb1554f6e7711cfbed76337fb6492da775c174903"
+    },
+    {
+      "path": "bls92.com/client/pelayaran.jpg",
+      "bytes": 13167,
+      "sha256": "284209b63904ad242221064905aa743219e30f58db173e9d40066b5e7613676a"
+    },
+    {
+      "path": "bls92.com/client/pln.jpg",
+      "bytes": 13069,
+      "sha256": "b432a2cad51f0af9399125e630abc72574f53a77110775f372d7fe4bd328e67a"
+    },
+    {
+      "path": "bls92.com/client/pln_batubara.jpg",
+      "bytes": 13878,
+      "sha256": "1d04a453671a02cf0052617bce63d1efc4a54a23c858bafd24b2242e6db890c4"
+    },
+    {
+      "path": "bls92.com/client/rizki_anugrah.jpg",
+      "bytes": 68677,
+      "sha256": "8720f602f9263f93f3c5866ae408a16202b444dd5b8be15fe8be072099a98537"
+    },
+    {
+      "path": "bls92.com/client/whw_alumina.jpg",
+      "bytes": 12231,
+      "sha256": "75658abe4ea140a207a379bb7ae12dbef513f922206c36c1ab41c5a9412f3168"
+    },
+    {
+      "path": "bls92.com/favicon-128x128.png",
+      "bytes": 6571,
+      "sha256": "baacf55b6058e9126cdaa96b108ec63aba16dc25220b861ea62a83ea1db29bcf"
+    },
+    {
+      "path": "bls92.com/gallery/chan_301_01.jpg",
+      "bytes": 42308,
+      "sha256": "b41448212c85a05bad53d5fbe5fc7c61462e10f9d9dbda9399b423a4167db9cc"
+    },
+    {
+      "path": "bls92.com/gallery/chan_302_02.jpg",
+      "bytes": 67989,
+      "sha256": "2a627973f36a95aa445fb5483c1b2c6f5cf34df55b35e3bb34fc496d55108018"
+    },
+    {
+      "path": "bls92.com/gallery/chan_303_04.jpg",
+      "bytes": 50836,
+      "sha256": "16d0f3fb8a42c6477b79ae4eccb500c18859e76f4f60043260e814cd601bb33e"
+    },
+    {
+      "path": "bls92.com/gallery/chan_304_18.jpg",
+      "bytes": 58344,
+      "sha256": "e98a771bfb124ba81b8fd6eee661810cb2912b18c73566c26f61cbc3856f7cc4"
+    },
+    {
+      "path": "bls92.com/gallery/chan_305_01.jpg",
+      "bytes": 47926,
+      "sha256": "87b19f019eb557af04b4035429cc2666674c4ced59014294011b69f78d82a6d9"
+    },
+    {
+      "path": "bls92.com/gallery/chan_306_01.jpg",
+      "bytes": 58846,
+      "sha256": "2cad1644d8f5ffd6af3ea77698c3a2083d024eecd406ab063ea0c51ecf350591"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_305_02.jpg",
+      "bytes": 134837,
+      "sha256": "6e4fcc7bb6a2bb41bd65628a8f164584ae5e4d778667d1d8971bf27028947a03"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_306_01.jpg",
+      "bytes": 376529,
+      "sha256": "72feb563398d750e7ea3e4c5b182dea68c06c891714e2ba53fe71de9c0d54166"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_165_03.jpg",
+      "bytes": 311705,
+      "sha256": "ac84cf9de2c50bae6d86522e18b57c0dbc4ec5b5c365490a8b7176979581db13"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_241_04.jpg",
+      "bytes": 441878,
+      "sha256": "5210dfd5d73386a198d0f2b6282db12dafe18321ac49a6c0eb4430962a9d8d29"
+    },
+    {
+      "path": "bls92.com/gallery/tb_165_04.jpg",
+      "bytes": 40059,
+      "sha256": "4ed81f39044b82dd8282a1b448130f586c610e3d09a62ed56b25b6cc29f588e1"
+    },
+    {
+      "path": "bls92.com/gallery/tb_166_02.jpg",
+      "bytes": 64769,
+      "sha256": "68610f61ed3f8a03de5c5f91facc7889eb5d304501cf6c30c5c4f2adbc9473aa"
+    },
+    {
+      "path": "bls92.com/gallery/tb_202_02.jpg",
+      "bytes": 46527,
+      "sha256": "1c131af22d67441878f56f8eba1cd039582ba58224969dc23e9e90f964232cdb"
+    },
+    {
+      "path": "bls92.com/gallery/tb_203_01.jpg",
+      "bytes": 52467,
+      "sha256": "8e685ad137c220a615e6ce6c8aa948fe3c458432dda233a827bebf429b6d2a9c"
+    },
+    {
+      "path": "bls92.com/gallery/tb_204_13.jpg",
+      "bytes": 66020,
+      "sha256": "bf95cf53c7c86c927ad01b74fe00b963a8b9c905b9d3637d2e96cce6bb3d3b0c"
+    },
+    {
+      "path": "bls92.com/gallery/tb_241_02.jpg",
+      "bytes": 64376,
+      "sha256": "8fdfe77e417864b4c3d0c48ea740a4bf4d3c841f0356e114fa3ac83a72190d12"
+    },
+    {
+      "path": "bls92.com/index.html",
+      "bytes": 81067,
+      "sha256": "3d1e1a280b1787dc6fc3eea0cee702741458bd1b9fc4877441b9b04ccdea4ab1"
+    },
+    {
+      "path": "bls92.com/logo_bls.png",
+      "bytes": 55147,
+      "sha256": "3290b8d72cddd8d3470017cb247729cc2f77a82218b3d1da6cf6585ef0d89dcd"
+    }
+  ],
+  "limitations": [
+    "Public linked pages and assets only; original source, secrets, internal Cloudflare settings and databases are excluded.",
+    "Unlinked pages and assets referenced only dynamically by JavaScript may not be captured.",
+    "See download.log for failed requests; a nonzero wget exit code means the capture is partial."
+  ]
+}
