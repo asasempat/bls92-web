@@ -1,0 +1,283 @@
+{
+  "host": "bls92.com",
+  "hash_checks": [
+    {
+      "path": "bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_buildManifest.js",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_ssgManifest.js",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/158-c2cd94a3dbb2f25a.js",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/framework-0c7baedefba6b077.js",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/main-2f8a559bf41c5649.js",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/pages/_app-5694e5b1845238e1.js",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/pages/index-d3ec73b2fdb8d98b.js",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/webpack-355ceab55f72754c.js",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/css/884420af70a6da83.css",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/10939feefdad71be-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/20b8b8f6f47c1e10-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/370d1cc320ec5619-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/3828f203592f7603-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/591327bf3b62a611-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/7777133e901cd5ed-s.p.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/839135d04a097cea-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/87c72f23c47212b9-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/916d3686010a8de2-s.p.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/9a881e2ac07d406b-s.p.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/d869208648ca5469-s.p.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/_next/static/media/f93b79c1ea023ab6-s.woff2",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/arrow-down.png",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/banner.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/alamjaya.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/amanah_batu_alam.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/antam.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/arutmin_indonesia.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/bomba.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/cakrawala_nusa_bahari.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/ghani_raya.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/indonesia_power.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/pelayaran.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/pln.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/pln_batubara.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/rizki_anugrah.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/client/whw_alumina.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/favicon-128x128.png",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/chan_301_01.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/chan_302_02.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/chan_303_04.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/chan_304_18.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/chan_305_01.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/chan_306_01.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_305_02.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_306_01.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_165_03.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_241_04.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/tb_165_04.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/tb_166_02.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/tb_202_02.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/tb_203_01.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/tb_204_13.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/gallery/tb_241_02.jpg",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/index.html",
+      "ok": true
+    },
+    {
+      "path": "bls92.com/logo_bls.png",
+      "ok": true
+    }
+  ],
+  "runs": [
+    {
+      "mode": "live",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "title": "Bintang Laut Sejahtera Sembilan Dua (BLS)",
+          "text_length": 2992,
+          "broken_images": [],
+          "links": [
+            "#partners",
+            "#contact",
+            "/#about"
+          ]
+        }
+      ],
+      "failures": [],
+      "page_errors": [],
+      "external_dependencies": []
+    },
+    {
+      "mode": "restored",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "title": "Bintang Laut Sejahtera Sembilan Dua (BLS)",
+          "text_length": 2992,
+          "broken_images": [],
+          "links": [
+            "#partners",
+            "#contact",
+            "/#about"
+          ]
+        }
+      ],
+      "failures": [
+        {
+          "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.261053961416!2d106.80777327582248!3d-6.2292739937588095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f19c6e35b28f%3A0x748573069d39f637!2s18%20Parc%20Place%20SCBD!5e0!3m2!1sid!2sid!4v1694232864754!5m2!1sid!2sid",
+          "error": "net::ERR_FAILED"
+        }
+      ],
+      "page_errors": [],
+      "external_dependencies": [
+        "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.261053961416!2d106.80777327582248!3d-6.2292739937588095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f19c6e35b28f%3A0x748573069d39f637!2s18%20Parc%20Place%20SCBD!5e0!3m2!1sid!2sid!4v1694232864754!5m2!1sid!2sid"
+      ]
+    }
+  ],
+  "repository_html_candidates": [
+    "index.html",
+    "pdf.html",
+    "404.html"
+  ]
+}
