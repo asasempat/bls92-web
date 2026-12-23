@@ -1,292 +1,1123 @@
 {
   "source": "https://bls92.com",
-  "captured_at": "2026-12-23T07:31:35.431481+00:00",
-  "wget_exit_code": 0,
+  "captured_at": "2026-12-23T07:42:12.089170+00:00",
   "files": [
+    {
+      "path": "bls92.com/404.html",
+      "bytes": 23224,
+      "sha256": "f7b4f8160bdc46b018ab9e0976fa979e699f8ced547662eaf171541f51108455",
+      "url": "https://bls92.com/404",
+      "status": 200,
+      "content_type": "text/html"
+    },
     {
       "path": "bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_buildManifest.js",
       "bytes": 384,
-      "sha256": "46213a442155f563d1d60c5c02abf2bbe100d9f359d6246ef87f2714fe8eb632"
+      "sha256": "46213a442155f563d1d60c5c02abf2bbe100d9f359d6246ef87f2714fe8eb632",
+      "url": "https://bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_buildManifest.js",
+      "status": 200,
+      "content_type": "text/javascript"
     },
     {
       "path": "bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_ssgManifest.js",
       "bytes": 77,
-      "sha256": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e"
+      "sha256": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e",
+      "url": "https://bls92.com/_next/static/XvZe5jtRlZj4xe6GHI3mY/_ssgManifest.js",
+      "status": 200,
+      "content_type": "text/javascript"
     },
     {
       "path": "bls92.com/_next/static/chunks/158-c2cd94a3dbb2f25a.js",
       "bytes": 121445,
-      "sha256": "89d0fe92314623fd33ed675c3449609753c1b415611da4eff52c2ac3d9050554"
+      "sha256": "89d0fe92314623fd33ed675c3449609753c1b415611da4eff52c2ac3d9050554",
+      "url": "https://bls92.com/_next/static/chunks/158-c2cd94a3dbb2f25a.js",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/16.f340e15051b2626f.js",
+      "bytes": 1084,
+      "sha256": "bd9c8a7e8aee9732f23b052a1fc83ba39361d043c32ccf6403e4698e739b7a80",
+      "url": "https://bls92.com/_next/static/chunks/16.f340e15051b2626f.js",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/2b7b2d2a.3d080bd290ecaa5c.js",
+      "bytes": 321439,
+      "sha256": "9fcf0370173ed1ba5402ab4d5cccd38462534a2e51f2a7b3722af38c4b1f598b",
+      "url": "https://bls92.com/_next/static/chunks/2b7b2d2a.3d080bd290ecaa5c.js",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/576.85c7b4be6f3e6cbe.js",
+      "bytes": 66231,
+      "sha256": "8bf0ace4e89709f4e9e15c40243fb93700e78e0e6a6d7b9878100261c5386ab3",
+      "url": "https://bls92.com/_next/static/chunks/576.85c7b4be6f3e6cbe.js",
+      "status": 200,
+      "content_type": "text/javascript"
     },
     {
       "path": "bls92.com/_next/static/chunks/framework-0c7baedefba6b077.js",
       "bytes": 141047,
-      "sha256": "1cd1cca3aebcdd10c33d713a95479909354ddbc5d5ad9761466ac27ea528895d"
+      "sha256": "1cd1cca3aebcdd10c33d713a95479909354ddbc5d5ad9761466ac27ea528895d",
+      "url": "https://bls92.com/_next/static/chunks/framework-0c7baedefba6b077.js",
+      "status": 200,
+      "content_type": "text/javascript"
     },
     {
       "path": "bls92.com/_next/static/chunks/main-2f8a559bf41c5649.js",
       "bytes": 115081,
-      "sha256": "1b3688fb6ea6ab464f23bae1057b00bc388b5b5970a87aa7f5742f23631141d1"
+      "sha256": "1b3688fb6ea6ab464f23bae1057b00bc388b5b5970a87aa7f5742f23631141d1",
+      "url": "https://bls92.com/_next/static/chunks/main-2f8a559bf41c5649.js",
+      "status": 200,
+      "content_type": "text/javascript"
     },
     {
       "path": "bls92.com/_next/static/chunks/pages/_app-5694e5b1845238e1.js",
       "bytes": 283402,
-      "sha256": "49b0fc0e81ab563fc595ed10d2aad15e2ce185ae70ee9f16c35bad1eb1f5426f"
+      "sha256": "49b0fc0e81ab563fc595ed10d2aad15e2ce185ae70ee9f16c35bad1eb1f5426f",
+      "url": "https://bls92.com/_next/static/chunks/pages/_app-5694e5b1845238e1.js",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/pages/_error-08a9db0f433628d8.js",
+      "bytes": 247,
+      "sha256": "dd6078ead8bbac621eb40e86a86ddcf503c4f3602a84574586e70ea4186b92df",
+      "url": "https://bls92.com/_next/static/chunks/pages/_error-08a9db0f433628d8.js",
+      "status": 200,
+      "content_type": "text/javascript"
     },
     {
       "path": "bls92.com/_next/static/chunks/pages/index-d3ec73b2fdb8d98b.js",
       "bytes": 38879,
-      "sha256": "88ade66619fd305630711579f975f700a7eef81bd07e0ac9a883f6904fe6609f"
+      "sha256": "88ade66619fd305630711579f975f700a7eef81bd07e0ac9a883f6904fe6609f",
+      "url": "https://bls92.com/_next/static/chunks/pages/index-d3ec73b2fdb8d98b.js",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "bls92.com/_next/static/chunks/pages/pdf-43898fd66deca7c9.js",
+      "bytes": 9836,
+      "sha256": "2ddc14a209864b8694517fbe815723d520e06a38eb5c4be191784410d20482dd",
+      "url": "https://bls92.com/_next/static/chunks/pages/pdf-43898fd66deca7c9.js",
+      "status": 200,
+      "content_type": "text/javascript"
     },
     {
       "path": "bls92.com/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js",
       "bytes": 91460,
-      "sha256": "0225eb034d024a03bdc90ea6c79f56193662e7c3eee909696298820e517cbb83"
+      "sha256": "0225eb034d024a03bdc90ea6c79f56193662e7c3eee909696298820e517cbb83",
+      "url": "https://bls92.com/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js",
+      "status": 200,
+      "content_type": "text/javascript"
     },
     {
       "path": "bls92.com/_next/static/chunks/webpack-355ceab55f72754c.js",
       "bytes": 5935,
-      "sha256": "ce9c5fa1b30ff3b7f8e54b8fb538b0d03de1b508ed3c6388496f07c2c23229cd"
+      "sha256": "ce9c5fa1b30ff3b7f8e54b8fb538b0d03de1b508ed3c6388496f07c2c23229cd",
+      "url": "https://bls92.com/_next/static/chunks/webpack-355ceab55f72754c.js",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "bls92.com/_next/static/css/534a413e1d480c8f.css",
+      "bytes": 8936,
+      "sha256": "b7589d6805a2a1431d70cf7ee4cf7ce7e38f009e73332f15faf3dbd7cccace8c",
+      "url": "https://bls92.com/_next/static/css/534a413e1d480c8f.css",
+      "status": 200,
+      "content_type": "text/css"
     },
     {
       "path": "bls92.com/_next/static/css/884420af70a6da83.css",
       "bytes": 3820,
-      "sha256": "ce28c828a1f135af4c73291626f375b6a8b4684e60ccccfe64ac41d98be8b8dc"
+      "sha256": "ce28c828a1f135af4c73291626f375b6a8b4684e60ccccfe64ac41d98be8b8dc",
+      "url": "https://bls92.com/_next/static/css/884420af70a6da83.css",
+      "status": 200,
+      "content_type": "text/css"
     },
     {
       "path": "bls92.com/_next/static/media/10939feefdad71be-s.woff2",
       "bytes": 5512,
-      "sha256": "9c15f7b06458075c69b40e79f03e62d43017ecf4c618487add407ee47e438684"
+      "sha256": "9c15f7b06458075c69b40e79f03e62d43017ecf4c618487add407ee47e438684",
+      "url": "https://bls92.com/_next/static/media/10939feefdad71be-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/20b8b8f6f47c1e10-s.woff2",
       "bytes": 39148,
-      "sha256": "6197a4123dfc798c91a85e5e1fde08a54770adfcdfd7300ff70dd26459cea817"
+      "sha256": "6197a4123dfc798c91a85e5e1fde08a54770adfcdfd7300ff70dd26459cea817",
+      "url": "https://bls92.com/_next/static/media/20b8b8f6f47c1e10-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/370d1cc320ec5619-s.woff2",
       "bytes": 5452,
-      "sha256": "5f9d6298f5edc6d2b57a6f3a30f87f1c93c84b7aad7c5e9bf9d3a2c9384403fa"
+      "sha256": "5f9d6298f5edc6d2b57a6f3a30f87f1c93c84b7aad7c5e9bf9d3a2c9384403fa",
+      "url": "https://bls92.com/_next/static/media/370d1cc320ec5619-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/3828f203592f7603-s.woff2",
       "bytes": 39324,
-      "sha256": "d036ece30c4960751b1d3f45e566e69ee976aa8b8e79dec5500b403f14cce653"
+      "sha256": "d036ece30c4960751b1d3f45e566e69ee976aa8b8e79dec5500b403f14cce653",
+      "url": "https://bls92.com/_next/static/media/3828f203592f7603-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/591327bf3b62a611-s.woff2",
       "bytes": 5544,
-      "sha256": "cb8bdeabc838774d9808eb7c4cfcea963b57855e34f84b54797076940c8e5986"
+      "sha256": "cb8bdeabc838774d9808eb7c4cfcea963b57855e34f84b54797076940c8e5986",
+      "url": "https://bls92.com/_next/static/media/591327bf3b62a611-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/7777133e901cd5ed-s.p.woff2",
       "bytes": 7748,
-      "sha256": "cd36de204aca2d5fa263a731f7c20009b5e3d754ba1f1e03c33e93a48f3e7446"
+      "sha256": "cd36de204aca2d5fa263a731f7c20009b5e3d754ba1f1e03c33e93a48f3e7446",
+      "url": "https://bls92.com/_next/static/media/7777133e901cd5ed-s.p.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/839135d04a097cea-s.woff2",
       "bytes": 39136,
-      "sha256": "721c714f0c0f4e859764f5c476aa7abc47bcb86689d50a7f9cf8a1ccbb4020f5"
+      "sha256": "721c714f0c0f4e859764f5c476aa7abc47bcb86689d50a7f9cf8a1ccbb4020f5",
+      "url": "https://bls92.com/_next/static/media/839135d04a097cea-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/87c72f23c47212b9-s.woff2",
       "bytes": 39564,
-      "sha256": "478b3ab728aaa25a76c8cd8bb04addde92c43d72e643d0fdc455340b44c3f074"
+      "sha256": "478b3ab728aaa25a76c8cd8bb04addde92c43d72e643d0fdc455340b44c3f074",
+      "url": "https://bls92.com/_next/static/media/87c72f23c47212b9-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/916d3686010a8de2-s.p.woff2",
       "bytes": 7884,
-      "sha256": "7d93459d86585bfcdbb7e0376056226adb25821ee54b96236fe2123e9560929f"
+      "sha256": "7d93459d86585bfcdbb7e0376056226adb25821ee54b96236fe2123e9560929f",
+      "url": "https://bls92.com/_next/static/media/916d3686010a8de2-s.p.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/9a881e2ac07d406b-s.p.woff2",
       "bytes": 7816,
-      "sha256": "9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526"
+      "sha256": "9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526",
+      "url": "https://bls92.com/_next/static/media/9a881e2ac07d406b-s.p.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/d869208648ca5469-s.p.woff2",
       "bytes": 8000,
-      "sha256": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149"
+      "sha256": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149",
+      "url": "https://bls92.com/_next/static/media/d869208648ca5469-s.p.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
     },
     {
       "path": "bls92.com/_next/static/media/f93b79c1ea023ab6-s.woff2",
       "bytes": 5384,
-      "sha256": "4ce2c84c474fb80b33e347ae6f356796021d6fd42e88a6352fc6e9ca0b22bd63"
+      "sha256": "4ce2c84c474fb80b33e347ae6f356796021d6fd42e88a6352fc6e9ca0b22bd63",
+      "url": "https://bls92.com/_next/static/media/f93b79c1ea023ab6-s.woff2",
+      "status": 200,
+      "content_type": "font/woff2"
+    },
+    {
+      "path": "bls92.com/about_us.jpg",
+      "bytes": 125116,
+      "sha256": "4aa5d0ba0f0fdb9bb893e0a269c914135a9a011e27a0ac6f9070c535b2a35a13",
+      "url": "https://bls92.com/about_us.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/arrow-down.png",
       "bytes": 182,
-      "sha256": "b72137c2f9a5addae6e3e670932a0f6f81ac3b5b9531ce48f27168f22e9fe7cb"
+      "sha256": "b72137c2f9a5addae6e3e670932a0f6f81ac3b5b9531ce48f27168f22e9fe7cb",
+      "url": "https://bls92.com/arrow-down.png",
+      "status": 200,
+      "content_type": "image/png"
     },
     {
       "path": "bls92.com/banner.jpg",
       "bytes": 400301,
-      "sha256": "91f8387b9590090ad8be267696963a69b9c2b455126561908081267f635818b9"
+      "sha256": "91f8387b9590090ad8be267696963a69b9c2b455126561908081267f635818b9",
+      "url": "https://bls92.com/banner.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/bls_icon.png",
+      "bytes": 29168,
+      "sha256": "f28694050257e7dc7a69f66574c3959061ec63f3c5c398c63ea9413d34f7cc4b",
+      "url": "https://bls92.com/bls_icon.png",
+      "status": 200,
+      "content_type": "image/png"
     },
     {
       "path": "bls92.com/client/alamjaya.jpg",
       "bytes": 16781,
-      "sha256": "b5f6de277bd98594624c379ea070585e4d1f9b1397f5987904c42a773432d37d"
+      "sha256": "b5f6de277bd98594624c379ea070585e4d1f9b1397f5987904c42a773432d37d",
+      "url": "https://bls92.com/client/alamjaya.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/amanah_batu_alam.jpg",
       "bytes": 75840,
-      "sha256": "535f5bee36797c93ce33e85c0bc81bb126e445e664d528c3a28fdee8a5c4d47b"
+      "sha256": "535f5bee36797c93ce33e85c0bc81bb126e445e664d528c3a28fdee8a5c4d47b",
+      "url": "https://bls92.com/client/amanah_batu_alam.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/antam.jpg",
       "bytes": 29068,
-      "sha256": "105c253b777aa7c3a9a140799d1fb34eda53787fad5d8c7c588dc3cb82a46670"
+      "sha256": "105c253b777aa7c3a9a140799d1fb34eda53787fad5d8c7c588dc3cb82a46670",
+      "url": "https://bls92.com/client/antam.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/arutmin_indonesia.jpg",
       "bytes": 16313,
-      "sha256": "3e1ae89babda6f96f889c4cd07c2774fce26fe0b63070a402ed4cb2ad81b3aeb"
+      "sha256": "3e1ae89babda6f96f889c4cd07c2774fce26fe0b63070a402ed4cb2ad81b3aeb",
+      "url": "https://bls92.com/client/arutmin_indonesia.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/bomba.jpg",
       "bytes": 21004,
-      "sha256": "7c696bf0c7785c07bf59e941460806e37b6573f5dff5efaf66d91d34225582ec"
+      "sha256": "7c696bf0c7785c07bf59e941460806e37b6573f5dff5efaf66d91d34225582ec",
+      "url": "https://bls92.com/client/bomba.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/cakrawala_nusa_bahari.jpg",
       "bytes": 12224,
-      "sha256": "ccf99ef50b9763571c85d1d71432dda74376898a283fdb5b6141d8c1c8189d5d"
+      "sha256": "ccf99ef50b9763571c85d1d71432dda74376898a283fdb5b6141d8c1c8189d5d",
+      "url": "https://bls92.com/client/cakrawala_nusa_bahari.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/ghani_raya.jpg",
       "bytes": 24830,
-      "sha256": "1b5d9fb6de27647cfccfe576d99a7abebbe56bab2884b6a7ad9756729967306a"
+      "sha256": "1b5d9fb6de27647cfccfe576d99a7abebbe56bab2884b6a7ad9756729967306a",
+      "url": "https://bls92.com/client/ghani_raya.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/indonesia_power.jpg",
       "bytes": 43639,
-      "sha256": "9ddb7b28da952d6a23b49ddeb1554f6e7711cfbed76337fb6492da775c174903"
+      "sha256": "9ddb7b28da952d6a23b49ddeb1554f6e7711cfbed76337fb6492da775c174903",
+      "url": "https://bls92.com/client/indonesia_power.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/pelayaran.jpg",
       "bytes": 13167,
-      "sha256": "284209b63904ad242221064905aa743219e30f58db173e9d40066b5e7613676a"
+      "sha256": "284209b63904ad242221064905aa743219e30f58db173e9d40066b5e7613676a",
+      "url": "https://bls92.com/client/pelayaran.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/pln.jpg",
       "bytes": 13069,
-      "sha256": "b432a2cad51f0af9399125e630abc72574f53a77110775f372d7fe4bd328e67a"
+      "sha256": "b432a2cad51f0af9399125e630abc72574f53a77110775f372d7fe4bd328e67a",
+      "url": "https://bls92.com/client/pln.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/pln_batubara.jpg",
       "bytes": 13878,
-      "sha256": "1d04a453671a02cf0052617bce63d1efc4a54a23c858bafd24b2242e6db890c4"
+      "sha256": "1d04a453671a02cf0052617bce63d1efc4a54a23c858bafd24b2242e6db890c4",
+      "url": "https://bls92.com/client/pln_batubara.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/rizki_anugrah.jpg",
       "bytes": 68677,
-      "sha256": "8720f602f9263f93f3c5866ae408a16202b444dd5b8be15fe8be072099a98537"
+      "sha256": "8720f602f9263f93f3c5866ae408a16202b444dd5b8be15fe8be072099a98537",
+      "url": "https://bls92.com/client/rizki_anugrah.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/client/whw_alumina.jpg",
       "bytes": 12231,
-      "sha256": "75658abe4ea140a207a379bb7ae12dbef513f922206c36c1ab41c5a9412f3168"
+      "sha256": "75658abe4ea140a207a379bb7ae12dbef513f922206c36c1ab41c5a9412f3168",
+      "url": "https://bls92.com/client/whw_alumina.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/BG_CHANDRA_301.pdf",
+      "bytes": 204833,
+      "sha256": "7d6c4d1d7e53b962c7ad767785c44748773a4ccc988d7481ab1faddbeb4c858e",
+      "url": "https://bls92.com/detail-pdf-ship/BG_CHANDRA_301.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/BG_CHANDRA_302.pdf",
+      "bytes": 297158,
+      "sha256": "689715dfa8c255798b8da1b8b4b2f1480c20a2e990db2d11af529bc7221f5fc1",
+      "url": "https://bls92.com/detail-pdf-ship/BG_CHANDRA_302.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/BG_CHANDRA_303.pdf",
+      "bytes": 84750,
+      "sha256": "d761b3456b9caad3ff0c582e483c3933d4755270a898a9b343bbc895302125e9",
+      "url": "https://bls92.com/detail-pdf-ship/BG_CHANDRA_303.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/BG_CHANDRA_304.pdf",
+      "bytes": 100485,
+      "sha256": "37c6f4c149f35f6a1c6b800c84da2a946ead9e39b085783e49d5700d9f5ed182",
+      "url": "https://bls92.com/detail-pdf-ship/BG_CHANDRA_304.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/BG_CHANDRA_305.pdf",
+      "bytes": 386744,
+      "sha256": "8cce80b179b83405d7e5f476a2f57a3624d342fdbdf1990e73b4bda4e0b58102",
+      "url": "https://bls92.com/detail-pdf-ship/BG_CHANDRA_305.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/BG_CHANDRA_306.pdf",
+      "bytes": 181283,
+      "sha256": "18be3349c04932d68477a306b955c5be129253d657f85e32603eaf4b617d96c3",
+      "url": "https://bls92.com/detail-pdf-ship/BG_CHANDRA_306.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_165.pdf",
+      "bytes": 351690,
+      "sha256": "cd3ca9c373b79aa82d4625b88cde8783bd70f27f235de9d3b09600b9ae84ca85",
+      "url": "https://bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_165.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_166.pdf",
+      "bytes": 353620,
+      "sha256": "ce0428d9a8154869eae9bd7ab2d0466221d86c6201b487af3a2e9024c54acdab",
+      "url": "https://bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_166.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_202.pdf",
+      "bytes": 493251,
+      "sha256": "3cd9cabfe9133a42d129169639b3cb2e06d4c566b52e4fbab7f170b1825ac026",
+      "url": "https://bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_202.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_203.pdf",
+      "bytes": 312823,
+      "sha256": "2a9597c45cfd614cd070bb2371b393740c083a32a0b44a53c412b9d208bab839",
+      "url": "https://bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_203.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_204.pdf",
+      "bytes": 89458,
+      "sha256": "c33121a87359df76cb6c6d42b0e025401f9e427e295dcaf91b2610d4621196c9",
+      "url": "https://bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_204.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_241.pdf",
+      "bytes": 533579,
+      "sha256": "605afac78eaa555a306391cfc3ca5f275d6299f0864603794ae04affef744a75",
+      "url": "https://bls92.com/detail-pdf-ship/TB_BINTANG_LAUT_241.pdf",
+      "status": 200,
+      "content_type": "application/pdf"
     },
     {
       "path": "bls92.com/favicon-128x128.png",
       "bytes": 6571,
-      "sha256": "baacf55b6058e9126cdaa96b108ec63aba16dc25220b861ea62a83ea1db29bcf"
+      "sha256": "baacf55b6058e9126cdaa96b108ec63aba16dc25220b861ea62a83ea1db29bcf",
+      "url": "https://bls92.com/favicon-128x128.png",
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "path": "bls92.com/favicon.ico",
+      "bytes": 25931,
+      "sha256": "2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932",
+      "url": "https://bls92.com/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon"
     },
     {
       "path": "bls92.com/gallery/chan_301_01.jpg",
       "bytes": 42308,
-      "sha256": "b41448212c85a05bad53d5fbe5fc7c61462e10f9d9dbda9399b423a4167db9cc"
+      "sha256": "b41448212c85a05bad53d5fbe5fc7c61462e10f9d9dbda9399b423a4167db9cc",
+      "url": "https://bls92.com/gallery/chan_301_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/chan_302_02.jpg",
       "bytes": 67989,
-      "sha256": "2a627973f36a95aa445fb5483c1b2c6f5cf34df55b35e3bb34fc496d55108018"
+      "sha256": "2a627973f36a95aa445fb5483c1b2c6f5cf34df55b35e3bb34fc496d55108018",
+      "url": "https://bls92.com/gallery/chan_302_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/chan_302_03.jpg",
+      "bytes": 60901,
+      "sha256": "8a10fa80b43a7f23e83a5d57188b39232ba0eb77a04f3ae73f95eadac0c77d9f",
+      "url": "https://bls92.com/gallery/chan_302_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/chan_303_04.jpg",
       "bytes": 50836,
-      "sha256": "16d0f3fb8a42c6477b79ae4eccb500c18859e76f4f60043260e814cd601bb33e"
+      "sha256": "16d0f3fb8a42c6477b79ae4eccb500c18859e76f4f60043260e814cd601bb33e",
+      "url": "https://bls92.com/gallery/chan_303_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/chan_304_18.jpg",
       "bytes": 58344,
-      "sha256": "e98a771bfb124ba81b8fd6eee661810cb2912b18c73566c26f61cbc3856f7cc4"
+      "sha256": "e98a771bfb124ba81b8fd6eee661810cb2912b18c73566c26f61cbc3856f7cc4",
+      "url": "https://bls92.com/gallery/chan_304_18.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/chan_305_01.jpg",
       "bytes": 47926,
-      "sha256": "87b19f019eb557af04b4035429cc2666674c4ced59014294011b69f78d82a6d9"
+      "sha256": "87b19f019eb557af04b4035429cc2666674c4ced59014294011b69f78d82a6d9",
+      "url": "https://bls92.com/gallery/chan_305_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/chan_306_01.jpg",
       "bytes": 58846,
-      "sha256": "2cad1644d8f5ffd6af3ea77698c3a2083d024eecd406ab063ea0c51ecf350591"
+      "sha256": "2cad1644d8f5ffd6af3ea77698c3a2083d024eecd406ab063ea0c51ecf350591",
+      "url": "https://bls92.com/gallery/chan_306_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_301_01.jpg",
+      "bytes": 188052,
+      "sha256": "93a2e84556b1f117225494a9c5f0109b2d678ed8d48c1f168f578c13fe737677",
+      "url": "https://bls92.com/gallery/detail/chan_301_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_301_02.jpg",
+      "bytes": 202954,
+      "sha256": "0adf0b5cfedb880a83c8324844bace1ddd18b55bc90969fb7f4d5292509defa8",
+      "url": "https://bls92.com/gallery/detail/chan_301_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_301_03.jpg",
+      "bytes": 172863,
+      "sha256": "05fdfff48bb7f2b7d6c2af5f284c99c2f708b5f8ae32ce478de5cc1e61c8a66d",
+      "url": "https://bls92.com/gallery/detail/chan_301_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_302_01.jpg",
+      "bytes": 358835,
+      "sha256": "5963644d11c40dc9d950a5e5e5d4e27f77e483273d884bb9524a1dcf2be724d3",
+      "url": "https://bls92.com/gallery/detail/chan_302_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_302_02.jpg",
+      "bytes": 251625,
+      "sha256": "351f77474b915401d8da7e1d96be7210a339858a8bc8577f9f3f519a48614733",
+      "url": "https://bls92.com/gallery/detail/chan_302_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_302_03.jpg",
+      "bytes": 316268,
+      "sha256": "b5e70ab34f74e0f1a06e8ba92b4016ad69bbae825938bf50521ee4b6d405b63f",
+      "url": "https://bls92.com/gallery/detail/chan_302_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_302_04.jpg",
+      "bytes": 275750,
+      "sha256": "48d87e2f39300c2732bb750fa8b2a0fb7bdff24483c04ca0a968e2ca8c2a84b0",
+      "url": "https://bls92.com/gallery/detail/chan_302_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_303_01.jpg",
+      "bytes": 203148,
+      "sha256": "486176e5e68074e3872091bf1b49c9af52e5a4b7075e91b58d37d1cbe5c499b8",
+      "url": "https://bls92.com/gallery/detail/chan_303_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_303_03.jpg",
+      "bytes": 121068,
+      "sha256": "16457106f0a43bb3bc21b62fad50785b0c279b04204faaf2f9a375a11ef98c31",
+      "url": "https://bls92.com/gallery/detail/chan_303_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_303_04.jpg",
+      "bytes": 265526,
+      "sha256": "7057dac772ab0006a1ab263697d93b88e8afde6fd868a62083f198199caed02e",
+      "url": "https://bls92.com/gallery/detail/chan_303_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_304_09.jpg",
+      "bytes": 589059,
+      "sha256": "2b1a1205268c7fd86fecfd8584217e39f8fc93c6abcc562859f0742797fbace5",
+      "url": "https://bls92.com/gallery/detail/chan_304_09.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_304_12.jpg",
+      "bytes": 409169,
+      "sha256": "2657d28e573f158045563265d813676ca1266068dd3f5634c769c1ea7f74c1c5",
+      "url": "https://bls92.com/gallery/detail/chan_304_12.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_304_18.jpg",
+      "bytes": 317612,
+      "sha256": "59affdb8d62bb988880d7d2321afc4e500fcf11080caab080a8e465980acc84f",
+      "url": "https://bls92.com/gallery/detail/chan_304_18.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_304_20.jpg",
+      "bytes": 424358,
+      "sha256": "d84736a26605d71dfd1a7d94fe9d2abbc4d6cceb6632912a8565d5db85b3a83e",
+      "url": "https://bls92.com/gallery/detail/chan_304_20.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_305_01.jpg",
+      "bytes": 248942,
+      "sha256": "018dada2c87de101027968f72d7798e3bdbb9f52622de9eb2bdbe4335fbe91c7",
+      "url": "https://bls92.com/gallery/detail/chan_305_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/detail/chan_305_02.jpg",
       "bytes": 134837,
-      "sha256": "6e4fcc7bb6a2bb41bd65628a8f164584ae5e4d778667d1d8971bf27028947a03"
+      "sha256": "6e4fcc7bb6a2bb41bd65628a8f164584ae5e4d778667d1d8971bf27028947a03",
+      "url": "https://bls92.com/gallery/detail/chan_305_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_305_03.jpg",
+      "bytes": 149976,
+      "sha256": "78524cba8d3dde5c69c3a3af3dc80fbb3da70871c035dc7115b341b2b011bc0b",
+      "url": "https://bls92.com/gallery/detail/chan_305_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_305_04.jpg",
+      "bytes": 184239,
+      "sha256": "8094ece43e6c7a6951c21c33d71f19311f6690852fe7aeef256dfb26ef5ed169",
+      "url": "https://bls92.com/gallery/detail/chan_305_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/detail/chan_306_01.jpg",
       "bytes": 376529,
-      "sha256": "72feb563398d750e7ea3e4c5b182dea68c06c891714e2ba53fe71de9c0d54166"
+      "sha256": "72feb563398d750e7ea3e4c5b182dea68c06c891714e2ba53fe71de9c0d54166",
+      "url": "https://bls92.com/gallery/detail/chan_306_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_306_02.jpg",
+      "bytes": 236212,
+      "sha256": "fe57e60038ece03588070c05d3cf6a03b109eac5eec9ea01f680d1eee74fb011",
+      "url": "https://bls92.com/gallery/detail/chan_306_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_306_03.jpg",
+      "bytes": 402487,
+      "sha256": "95f4119b11bf46f088d0ce957dc366594d4013ff4cb336e332cd87988adb631a",
+      "url": "https://bls92.com/gallery/detail/chan_306_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/chan_306_04.jpg",
+      "bytes": 200176,
+      "sha256": "46ea88c4f3910ba5dee15ca9a7a193d411f3dcc9deebfb83e6ebdfd4225bff26",
+      "url": "https://bls92.com/gallery/detail/chan_306_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_165_01.jpg",
+      "bytes": 375040,
+      "sha256": "74032124b30b485961bda067451ed4cc8d3196c521648559d13043eede678db5",
+      "url": "https://bls92.com/gallery/detail/tb_165_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_165_02.jpg",
+      "bytes": 266454,
+      "sha256": "9525d8bb8d5b1079dc736c18e5581e76c8f78de9df3e1aaec264265275ecca43",
+      "url": "https://bls92.com/gallery/detail/tb_165_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/detail/tb_165_03.jpg",
       "bytes": 311705,
-      "sha256": "ac84cf9de2c50bae6d86522e18b57c0dbc4ec5b5c365490a8b7176979581db13"
+      "sha256": "ac84cf9de2c50bae6d86522e18b57c0dbc4ec5b5c365490a8b7176979581db13",
+      "url": "https://bls92.com/gallery/detail/tb_165_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_165_04.jpg",
+      "bytes": 321489,
+      "sha256": "ea8ba647a1b8cafc470ed56fba04c2c42f6fc15096f59e6a4d7a215ddd9922e9",
+      "url": "https://bls92.com/gallery/detail/tb_165_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_165_05.jpg",
+      "bytes": 317576,
+      "sha256": "6b771722e6a186cc8c7e1e73cd6068cfc4d2e3a41f0567db570ca76f1cf2f42b",
+      "url": "https://bls92.com/gallery/detail/tb_165_05.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_166_01.jpg",
+      "bytes": 285390,
+      "sha256": "ebbbb0f54df517f44bd4659d0ea478815c4ab72692369c69c531e4857fc84367",
+      "url": "https://bls92.com/gallery/detail/tb_166_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_166_02.jpg",
+      "bytes": 316691,
+      "sha256": "297a9ed1e9114feea2e4b978b1bfc601843e7087894d648343973a58e768c4da",
+      "url": "https://bls92.com/gallery/detail/tb_166_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_166_03.jpg",
+      "bytes": 905384,
+      "sha256": "d8251eff654ccc3d4221fcb1e4ebd9b72d927acf32df634b8516825845977452",
+      "url": "https://bls92.com/gallery/detail/tb_166_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_166_04.jpg",
+      "bytes": 824567,
+      "sha256": "34b126961e3da6d9dda85a7f78f77f13afa2d672835124d5100ae25c1f301c0b",
+      "url": "https://bls92.com/gallery/detail/tb_166_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_01.jpg",
+      "bytes": 236085,
+      "sha256": "b1aca60bb3cbb534231f8d66d94a45ca1e82d293508de204867c6fe6a844fdc2",
+      "url": "https://bls92.com/gallery/detail/tb_202_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_02-1.jpg",
+      "bytes": 338425,
+      "sha256": "6076b64486c8d57616c36557e871af465e5490faef56df1f5f7c8b27b1214ca0",
+      "url": "https://bls92.com/gallery/detail/tb_202_02-1.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_02.jpg",
+      "bytes": 338425,
+      "sha256": "6076b64486c8d57616c36557e871af465e5490faef56df1f5f7c8b27b1214ca0",
+      "url": "https://bls92.com/gallery/detail/tb_202_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_03.jpg",
+      "bytes": 295503,
+      "sha256": "ec51761dbe4fd67818d708b3b7128a5b16d5a4505293083d85765ca047deab3a",
+      "url": "https://bls92.com/gallery/detail/tb_202_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_04.jpg",
+      "bytes": 302546,
+      "sha256": "05c3b932584ebff1012a9d1558105732e4416e4bd53a71069179f59a53534251",
+      "url": "https://bls92.com/gallery/detail/tb_202_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_05.jpg",
+      "bytes": 361645,
+      "sha256": "47a2273381931f92ecdebe832f5879ae1dc6bcd2b17f643e43d1cbe179277e9e",
+      "url": "https://bls92.com/gallery/detail/tb_202_05.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_06-1.jpg",
+      "bytes": 333551,
+      "sha256": "07df0a4526d489933acdad8e055bc90a42531a09fda32daa0dfb44a1dec19af2",
+      "url": "https://bls92.com/gallery/detail/tb_202_06-1.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_06.jpg",
+      "bytes": 330655,
+      "sha256": "a36e8e72a022f4cbc6b63142ab73082e98b7f77f7e98ba5e7d6b38cf21049f38",
+      "url": "https://bls92.com/gallery/detail/tb_202_06.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_07.jpg",
+      "bytes": 122066,
+      "sha256": "1f5495261206a2570443e09162d7195f2b966fb134a4d297a8bea126e25a0dc8",
+      "url": "https://bls92.com/gallery/detail/tb_202_07.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_202_08.jpg",
+      "bytes": 121769,
+      "sha256": "4d8e323b3088d5538227ef7cbab4020d851a8ad2fd872850e81826578bd5ee20",
+      "url": "https://bls92.com/gallery/detail/tb_202_08.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_203_01.jpg",
+      "bytes": 421437,
+      "sha256": "cc2d63a9755ef6ad1c4b7b34629ca7ba6bd0063f591e518d47191c59f45797a5",
+      "url": "https://bls92.com/gallery/detail/tb_203_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_203_02.jpg",
+      "bytes": 521843,
+      "sha256": "9310cc3b18ae30fa81a6caea8e4314c1f56d56a0dee5b1a7f25e4097b38bc2f8",
+      "url": "https://bls92.com/gallery/detail/tb_203_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_203_03.jpg",
+      "bytes": 118267,
+      "sha256": "4df834ea2b2ce58fae7a8cab5baceb371bcb779828d932167b526a8a4a4a8444",
+      "url": "https://bls92.com/gallery/detail/tb_203_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_203_04.jpg",
+      "bytes": 756892,
+      "sha256": "3cac41d7bfd5439de4e2a2f6385846cd5440513127586cfd898235067aea0907",
+      "url": "https://bls92.com/gallery/detail/tb_203_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_204_08.jpg",
+      "bytes": 694930,
+      "sha256": "3e9b80ab8537878323dc4daa79394a1bb733c953fdcd258f5d36fa48f4554f01",
+      "url": "https://bls92.com/gallery/detail/tb_204_08.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_204_10.jpg",
+      "bytes": 633597,
+      "sha256": "25d534c692f15e13a1d5be9546330844d58d32f178403ec6aa87f6b28978684a",
+      "url": "https://bls92.com/gallery/detail/tb_204_10.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_204_13.jpg",
+      "bytes": 883630,
+      "sha256": "b94d45e925580a732ff2a58f59df9d2513386e3039d84421be48f7c7b70f2d56",
+      "url": "https://bls92.com/gallery/detail/tb_204_13.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_204_18.jpg",
+      "bytes": 677125,
+      "sha256": "81a677dbc27824008c47e9dfe093316fe3e6b2d574033ea578b225e642ef867e",
+      "url": "https://bls92.com/gallery/detail/tb_204_18.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_241_01.jpg",
+      "bytes": 498785,
+      "sha256": "0cbab848141c3b8885c939c4006827550c85eaaf8fb0ec04798e8d691ca5da59",
+      "url": "https://bls92.com/gallery/detail/tb_241_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_241_02.jpg",
+      "bytes": 555438,
+      "sha256": "680c8ea3023cc509847956567f966276783a842fd309a07bf0d530dc9f42e8c2",
+      "url": "https://bls92.com/gallery/detail/tb_241_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/gallery/detail/tb_241_03.jpg",
+      "bytes": 603861,
+      "sha256": "076b52f0c8805af99ceaa494dc34133f4b39ed0c3be67085398e2c6bd22381a7",
+      "url": "https://bls92.com/gallery/detail/tb_241_03.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/detail/tb_241_04.jpg",
       "bytes": 441878,
-      "sha256": "5210dfd5d73386a198d0f2b6282db12dafe18321ac49a6c0eb4430962a9d8d29"
+      "sha256": "5210dfd5d73386a198d0f2b6282db12dafe18321ac49a6c0eb4430962a9d8d29",
+      "url": "https://bls92.com/gallery/detail/tb_241_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/tb_165_04.jpg",
       "bytes": 40059,
-      "sha256": "4ed81f39044b82dd8282a1b448130f586c610e3d09a62ed56b25b6cc29f588e1"
+      "sha256": "4ed81f39044b82dd8282a1b448130f586c610e3d09a62ed56b25b6cc29f588e1",
+      "url": "https://bls92.com/gallery/tb_165_04.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/tb_166_02.jpg",
       "bytes": 64769,
-      "sha256": "68610f61ed3f8a03de5c5f91facc7889eb5d304501cf6c30c5c4f2adbc9473aa"
+      "sha256": "68610f61ed3f8a03de5c5f91facc7889eb5d304501cf6c30c5c4f2adbc9473aa",
+      "url": "https://bls92.com/gallery/tb_166_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/tb_202_02.jpg",
       "bytes": 46527,
-      "sha256": "1c131af22d67441878f56f8eba1cd039582ba58224969dc23e9e90f964232cdb"
+      "sha256": "1c131af22d67441878f56f8eba1cd039582ba58224969dc23e9e90f964232cdb",
+      "url": "https://bls92.com/gallery/tb_202_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/tb_203_01.jpg",
       "bytes": 52467,
-      "sha256": "8e685ad137c220a615e6ce6c8aa948fe3c458432dda233a827bebf429b6d2a9c"
+      "sha256": "8e685ad137c220a615e6ce6c8aa948fe3c458432dda233a827bebf429b6d2a9c",
+      "url": "https://bls92.com/gallery/tb_203_01.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/tb_204_13.jpg",
       "bytes": 66020,
-      "sha256": "bf95cf53c7c86c927ad01b74fe00b963a8b9c905b9d3637d2e96cce6bb3d3b0c"
+      "sha256": "bf95cf53c7c86c927ad01b74fe00b963a8b9c905b9d3637d2e96cce6bb3d3b0c",
+      "url": "https://bls92.com/gallery/tb_204_13.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/gallery/tb_241_02.jpg",
       "bytes": 64376,
-      "sha256": "8fdfe77e417864b4c3d0c48ea740a4bf4d3c841f0356e114fa3ac83a72190d12"
+      "sha256": "8fdfe77e417864b4c3d0c48ea740a4bf4d3c841f0356e114fa3ac83a72190d12",
+      "url": "https://bls92.com/gallery/tb_241_02.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/hamburger.png",
+      "bytes": 1090,
+      "sha256": "285fe85f8b3b5fc55d505f74aeb0db91171c5e8e53a1e01fe14ce00059a647cd",
+      "url": "https://bls92.com/hamburger.png",
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "path": "bls92.com/hamburger_black.png",
+      "bytes": 217,
+      "sha256": "180c413f936896ce3ff9a649bc4a52849964a55f3a56bcaa942b49792ff62262",
+      "url": "https://bls92.com/hamburger_black.png",
+      "status": 200,
+      "content_type": "image/png"
     },
     {
       "path": "bls92.com/index.html",
-      "bytes": 81067,
-      "sha256": "3d1e1a280b1787dc6fc3eea0cee702741458bd1b9fc4877441b9b04ccdea4ab1"
+      "bytes": 81434,
+      "sha256": "27e441c9663a07cd4f1bb65b8ff9a0ae005a247774c18a68b747d5ade1c6b1fa",
+      "url": "https://bls92.com/",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "path": "bls92.com/legality.jpg",
+      "bytes": 130801,
+      "sha256": "dda182013ce682a6484d6981c6df4275754fbd7e911b4c69cc04bdbac06914c1",
+      "url": "https://bls92.com/legality.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     },
     {
       "path": "bls92.com/logo_bls.png",
       "bytes": 55147,
-      "sha256": "3290b8d72cddd8d3470017cb247729cc2f77a82218b3d1da6cf6585ef0d89dcd"
+      "sha256": "3290b8d72cddd8d3470017cb247729cc2f77a82218b3d1da6cf6585ef0d89dcd",
+      "url": "https://bls92.com/logo_bls.png",
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "path": "bls92.com/next.svg",
+      "bytes": 1375,
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "url": "https://bls92.com/next.svg",
+      "status": 200,
+      "content_type": "image/svg+xml"
+    },
+    {
+      "path": "bls92.com/pdf.html",
+      "bytes": 22336,
+      "sha256": "1d07bfa445b5ccfc480699fd6a9f8a88b99d565786da41a3960d8c5152895c7d",
+      "url": "https://bls92.com/pdf",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "path": "bls92.com/port_service_1.png",
+      "bytes": 666663,
+      "sha256": "9d1e6618b4a631db77ad71c94588574c3222b6edbec63bcc871ea248412951cc",
+      "url": "https://bls92.com/port_service_1.png",
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "path": "bls92.com/port_service_2.jpg",
+      "bytes": 164577,
+      "sha256": "b8fdef7665a9f451f4ea6cd4dd2db7d3dadf660f8e7137f54beb7e1d0e3c7987",
+      "url": "https://bls92.com/port_service_2.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/robots.txt",
+      "bytes": 2676,
+      "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+      "url": "https://bls92.com/robots.txt",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "bls92.com/service.jpg",
+      "bytes": 124835,
+      "sha256": "b925fe9651c15963280f781ca709f92469499c72261c213d5479d3f687f1ce12",
+      "url": "https://bls92.com/service.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "path": "bls92.com/vercel.svg",
+      "bytes": 629,
+      "sha256": "3fa5cd757b418e18afc68ddebad55f443206e410327921ddb2bf1be731658880",
+      "url": "https://bls92.com/vercel.svg",
+      "status": 200,
+      "content_type": "image/svg+xml"
+    },
+    {
+      "path": "bls92.com/vision.jpg",
+      "bytes": 101509,
+      "sha256": "590be826420fa41149522f98019aafa7d861f08f569799ac6e86f48d288c90b6",
+      "url": "https://bls92.com/vision.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
     }
   ],
   "limitations": [
-    "Public linked pages and assets only; original source, secrets, internal Cloudflare settings and databases are excluded.",
-    "Unlinked pages and assets referenced only dynamically by JavaScript may not be captured.",
-    "See download.log for failed requests; a nonzero wget exit code means the capture is partial."
+    "Public deployed output only; no authenticated Cloudflare export, private source, DNS zone, secrets or database.",
+    "Repository paths are discovery hints only; file bytes were fetched from the live site. Unavailable hints are not silently replaced with repository files.",
+    "Maps require internet. A public crawl cannot prove absence of unlinked files."
   ]
 }

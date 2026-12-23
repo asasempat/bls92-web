@@ -1,0 +1,7 @@
+{
+  "name": "restore-bls92-com",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": "./bls92.com"
+  }
+}
